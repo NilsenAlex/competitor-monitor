@@ -1,0 +1,32 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Private/local usage data
+history.json
+data/history.json
+data/screenshots/
+data/*.pdf
+
+# Build artefacts
+build/
+dist/
+desktop/build/
+desktop/dist/
+*.spec
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
